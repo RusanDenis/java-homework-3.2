@@ -5,10 +5,10 @@ public class Main {
     public static void main(String[] args) {
         BmiService service = new BmiService();
         double height = 1.75;
-        double weight = 75;
+        double weight = 105;
 
         double bmi = service.calculate(height, weight);
-        System.out.println((int)bmi);
+        System.out.println(bmi);
 
 
     }
