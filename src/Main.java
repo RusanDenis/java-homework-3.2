@@ -7,7 +7,7 @@ public class Main {
         double height = 1.75;
         double weight = 105;
 
-        double bmi = service.calculate(height, weight);
+        int bmi = service.calculate(height, weight);
         System.out.println(bmi);
 
 
